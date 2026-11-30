@@ -1,0 +1,28 @@
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Coverage files
+*.out
+coverage.*
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
