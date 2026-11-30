@@ -14,7 +14,7 @@ A repository documenting my journey learning Go (Golang) through the official A 
 
 ## Progress
 
-- [ ] Basics
+- [x] Basics
 - [ ] Flow Control
 - [ ] More Types
 - [ ] Methods and Interfaces
